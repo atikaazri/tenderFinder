@@ -1,0 +1,29 @@
+# Virtual environment folders
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment & secrets
+.env
+*.env
+
+# OS-specific junk
+Thumbs.db        # Windows
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Build / distribution folders
+build/
+out/
+dist/
+*.egg-info/
+
+# Logs
+*.log
